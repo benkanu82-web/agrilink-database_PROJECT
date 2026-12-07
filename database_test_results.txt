@@ -1,0 +1,25 @@
+AgriLink - database test results (08_database_tests.sql)
+Run on PostgreSQL after scripts 01-06.
+
+PASS T01 foreign key rejects a listing for a farmer that does not exist
+PASS T02 CHECK constraint rejects an invalid Sierra Leone phone number
+PASS T03 negative price rejected (trigger / CHECK)
+PASS T04 ON DELETE RESTRICT protects a farmer that has listings
+PASS T05 agri_place_order reduced stock from 100 to 70
+PASS T06 order total calculated by the database: 30 kg x 10 = 300.00
+PASS T07 overselling rejected: Insufficient stock or listing is not active
+PASS T08 the failed order left no order row and no stock change (atomic)
+PASS T09 trigger restored the stock after cancelling (back to 100)
+PASS T10 cancelled order cannot be reopened: A cancelled order cannot be reopened
+PASS T11 delivered order cannot be cancelled: A delivered order cannot be cancelled
+PASS T12 listing became sold_out when stock reached 0
+PASS T13 sold-out listing cannot be ordered
+PASS T14 view v_active_listings shows the active listing
+PASS T15 view v_crop_market_summary averages only active listings (20.00)
+PASS T16 agri_farmer_credit_score = 21 (2 sales, NLe 1000)
+PASS T17 view v_farmer_sales_summary agrees with the function (21)
+PASS T18 price_history recorded the first price and the change (2 rows)
+PASS T19 trigger refreshed updated_at automatically
+PASS T20 an account must be linked to exactly one matching profile
+PASS T21 usernames are unique regardless of capital letters
+RESULT: 21 passed, 0 failed
