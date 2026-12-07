@@ -46,6 +46,6 @@ MIT - see `LICENSE`.
 
 
 |NAMES|                 |IDNUMBER|
-Eng zeyad mohamed elgabry 905005887
+Zeyad M Elgabry         905005887
 LENNARD BEN KANU        905005868
 Kerry R A Davies.       905005923
